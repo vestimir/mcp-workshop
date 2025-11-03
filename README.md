@@ -1,11 +1,15 @@
 # Model Context Protocol — Workshop starter
 
+<a href="https://glama.ai/mcp/servers/@vestimir/mcp-workshop">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@vestimir/mcp-workshop/badge" alt="Workshop Starter MCP server" />
+</a>
+
 ## Ideas
 
 - Get public holidays: I have 15 remaining vacation days, use public holidays and optimize when to get them.
 - Get HDD free space: How many copies of War and Peace I can store in the remaining space on my HDD?
-- Convert timezones: What time in Valencia is 9am NY time? Here’s the agenda for the conference, show me the schedule in Sofia time.
-- Get latest news from RSS: What are the positive news from CNN? Summarize what’s happening in the USA right now in the style of Bill Hicks.
+- Convert timezones: What time in Valencia is 9am NY time? Here's the agenda for the conference, show me the schedule in Sofia time.
+- Get latest news from RSS: What are the positive news from CNN? Summarize what's happening in the USA right now in the style of Bill Hicks.
 - Get diff of pull request: Perform code review of this open source PR https://github.com/rails/rails/pull/55072 (hint if you append .diff to the URL you get the git diff patch)
 - Get Core Web Vitals for an URL: How can I improve the performance of this website https://www.flywire.com
 
@@ -83,5 +87,4 @@ You can use the following clients:
 - Cursor
 - Zed
 
-Follow its configuration to add the MCP server to the list of tools. 
-
+Follow its configuration to add the MCP server to the list of tools.
